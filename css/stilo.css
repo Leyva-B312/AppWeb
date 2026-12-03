@@ -1,4 +1,30 @@
-hi{
+h1{
     color: blue;
     text-align: center;
+}
+.menu{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: skyblue;
+    padding:0;
+    margin:0;
+}
+.menu li{
+    margin: 10px;
+    padding: 10px;
+}
+.menu li a{
+    display: block;
+    color: white;
+    padding: 15px 25px;
+    text-decoration:none;
+    font-size: 10px ;
+    transition: all 0.3 ease;
+}
+
+.menu li a:hover{
+    background-color: brown;
+    border-radius: 5px;
+    color: blueviolet;
 }
