@@ -30,8 +30,8 @@ h1{
 }
 
 .contenedor{
-    width: 80px;
-    height: 100vh;
+    width: 80%;
+    height: 800px;
     margin: 0 auto;
     padding: 30px;
     background-color: white;
